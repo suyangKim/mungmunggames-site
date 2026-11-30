@@ -227,7 +227,7 @@ dialog.lightbox p strong { font-family: var(--font-display); font-weight: 400; m
   .gallery-nav { display: none; }
 }
 
-/* Per-game theme: TapShield (neon night) */
+/* Per-game theme: Pulse Sky, formerly TapShield (neon night) */
 body.neon {
   --bg: #050b18; --bg-2: #0c1830; --card: #0c1830; --fg: #e6f4ff; --muted: #8fa9c4; --rule: #1d3354;
   --green: #5fe3ea; --green-ink: #5fe3ea; --blue: #3a7bd5; --pink: #f59e2b; --yellow: #ffc857;
