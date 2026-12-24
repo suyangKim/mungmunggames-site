@@ -20,15 +20,15 @@
 <div class="lang"><a href="#ko">한국어</a><a href="#en">English</a></div>
 <section id="ko">
 <h1>개인정보처리방침</h1>
-<p class="meta">시행일: 2026년 12월 23일</p>
-<p>Mungmung Games(이하 "개발자")는 모바일 게임 <strong>Cork &amp; Ribbon</strong>(코르크 앤 리본, 이하 "앱")을 만들고 운영합니다. 이 방침은 기기에 저장되는 게임 데이터, 클라우드 저장, Google 광고, 광고 제거 구매에서 처리되는 정보와 이용자의 선택을 설명합니다. 앱 이용에 회원가입이나 별도 앱 계정이 필요하지 않으며, 개발자의 자체 게임 서버는 없습니다.</p>
+<p class="meta">시행일: 2026년 12월 24일</p>
+<p>Mungmung Games(이하 "개발자")는 모바일 게임 <strong>Cork &amp; Ribbon</strong>(코르크 앤 리본, 이하 "앱")을 만들고 운영합니다. 이 방침은 기기에 저장되는 게임 데이터, 클라우드 저장, Google 광고, 광고 제거 구매, 플레이 통계에서 처리되는 정보와 이용자의 선택을 설명합니다. 앱 이용에 회원가입이나 별도 앱 계정이 필요하지 않으며, 개발자의 자체 게임 서버는 없습니다.</p>
 
 <h2>1. 기기에 저장되는 데이터</h2>
 <p>앱은 아래 정보를 기기 안의 앱 저장 공간에 저장합니다.</p>
 <ul>
-<li><strong>진행 기록(저장 데이터):</strong> 스테이지별 클리어 여부·최고 별·최소 이동 수·클리어 횟수, 동전, 힌트·되돌리기·빈 병 아이템 수, 장식, 손님·레시피 도감, 이미 본 안내 화면, 광고 제거 구매 여부, 설정(음량, 음소거, 움직임 줄이기, 색 구분 보조, 진동, 언어).</li>
+<li><strong>진행 기록(저장 데이터):</strong> 스테이지별 클리어 여부·최고 별·최소 이동 수·클리어 횟수, 동전, 힌트·되돌리기·빈 병 아이템 수, 별 보상을 받은 챕터, 오늘의 판 기록(마지막 날짜, 클리어 여부, 도장 수), 장식, 손님·레시피 도감, 이미 본 안내 화면, 광고 제거 구매 여부, 설정(음량, 음소거, 움직임 줄이기, 색 구분 보조, 진동, 언어, 플레이 통계 선택).</li>
 <li><strong>설치 식별자:</strong> 저장 데이터 사본을 서로 구별하기 위해 앱이 처음 저장할 때 만드는 무작위 값과 저장 번호·저장 시각입니다. 이름, 이메일, 기기 식별자나 광고 ID와 연결하지 않습니다.</li>
-<li><strong>플레이 기록:</strong> 스테이지 시도별 결과, 이동 수, 별, 플레이 시간, 힌트·되돌리기·재시작 횟수 등 최근 최대 2,000건을 기기에만 저장합니다. 앱은 이 기록을 전송하지 않으며 클라우드 저장에도 넣지 않습니다. 설정에서 이 기록을 복사하거나 지울 수 있습니다. 복사한 기록을 문의 메일에 붙여 보내면 개발자가 받습니다(8절).</li>
+<li><strong>플레이 기록:</strong> 스테이지 시도별 결과, 이동 수, 별, 플레이 시간, 힌트·되돌리기·재시작 횟수 등 최근 최대 2,000건을 기기에만 저장합니다. 앱은 이 기록 파일을 전송하지 않으며 클라우드 저장에도 넣지 않습니다. 앱이 보내는 플레이 통계는 이 파일과 별개이며 6절에서 설명합니다. 설정에서 이 기록을 복사하거나 지울 수 있습니다. 복사한 기록을 문의 메일에 붙여 보내면 개발자가 받습니다(8절).</li>
 </ul>
 <p>Android에서는 기기의 백업 설정에 따라 진행 기록 파일(<code>profile.json</code>)이 Google 백업이나 기기 간 이전에 포함될 수 있습니다. iOS 등 다른 운영체제도 기기 백업 설정에 따라 앱 데이터를 백업할 수 있습니다. 이 백업은 개발자가 아니라 플랫폼이 처리합니다.</p>
 
@@ -69,17 +69,25 @@
 <ul>
 <li><strong>광고 동의:</strong> 앱은 시작할 때 Google UMP로 동의 상태를 확인하고, 동의가 필요한 경우 광고를 요청하기 전에 동의 화면을 보여 줍니다. 동의 상태를 확인하지 못하면 광고를 요청하지 않습니다.</li>
 <li><strong>개인정보 옵션:</strong> UMP가 필요하다고 알린 경우 설정에 [개인정보 옵션] 버튼이 나타나며, 언제든 광고 관련 선택을 검토·변경할 수 있습니다. 동의를 거부하면 광고가 제한되거나 표시되지 않을 수 있으며, 항상 비맞춤형 광고가 나온다고 보장하지 않습니다. 버튼을 찾을 수 없으면 <a href="#contact">아래 연락처</a>로 앱 버전과 지역을 알려 주세요.</li>
+<li><strong>플레이 통계:</strong> 기기 언어가 한국어이면 통계를 보내기 전에 동의를 먼저 묻습니다. 다른 언어에서는 묻지 않고 보냅니다. 어느 쪽이든 설정의 [플레이 통계 보내기]로 언제든 끄거나 켤 수 있으며, 끄면 그때부터 모으지 않습니다. 끄기 전에 모은 통계는 그 뒤에 전송될 수 있습니다. 끄거나 동의하지 않아도 게임은 똑같이 할 수 있습니다. Google UMP가 유럽 개인정보 규정(GDPR) 적용 지역이라고 알린 경우에는 통계를 보내지 않으며 이 항목도 나타나지 않습니다. 통계가 켜져 있던 기기의 언어나 지역이 바뀌면, 다음에 앱을 켠 뒤 확인이 끝날 때까지 통계가 전송될 수 있습니다.</li>
 <li><strong>기기 설정:</strong> Android의 광고 관련 기기 설정에서 광고 ID를 재설정·삭제할 수 있습니다. 메뉴와 지원 기능은 운영체제 버전에 따라 다릅니다.</li>
 <li><strong>보상형 광고:</strong> 보상형 광고 시청은 이용자가 선택합니다. 다만 광고 시청을 선택하기 전에도 SDK 초기화나 광고 미리 불러오기가 이루어질 수 있습니다.</li>
 <li><strong>클라우드 저장:</strong> 2절의 방법으로 동기화를 멈추거나 클라우드 사본을 삭제할 수 있습니다.</li>
 </ul>
 
-<h2>6. 분석과 충돌 보고</h2>
-<p>앱에는 개발자가 넣은 별도의 분석·충돌 보고 서비스(예: Firebase Analytics, Crashlytics)가 없습니다. 개발자는 게임 플레이 통계를 받지 않습니다. 광고 SDK의 자체 진단 정보 처리는 3절을 따릅니다.</p>
+<h2 id="play-statistics">6. 플레이 통계와 충돌 보고</h2>
+<p>개발자는 난이도와 광고 빈도 등 게임을 다듬기 위해 Google Analytics for Firebase(이하 "Firebase Analytics")로 플레이 통계를 받습니다. 광고를 맞추거나 이용자가 누구인지 알아내는 데는 쓰지 않습니다. 언제 보내는지와 끄는 방법은 5절에 있습니다.</p>
+<ul>
+<li><strong>플레이 통계:</strong> 스테이지 시작·이어 하기·클리어·실패(이유 포함)·나가기·다시 시작과 그때의 스테이지 번호(오늘의 판은 번호 대신 "오늘의 판"으로만 보냄), 이미 깬 스테이지인지, 시도 횟수, 이동 수, 플레이 시간, 별, 힌트·되돌리기·빈 병 사용, 막힌 적이 있는지, 광고 버튼이 보였는지, 광고가 떴는지, 보상형 광고를 끝까지 봤는지.</li>
+<li><strong>SDK가 함께 보내는 정보:</strong> 앱을 설치할 때 만들어지는 분석용 번호(앱 인스턴스 ID 등), 기기 모델, 운영체제, 언어, 시간대, 앱 버전과 설치 경로, 앱을 처음 열거나 다시 연 때와 사용 시간, 화면 전환, 앱 업데이트·데이터 삭제·앱 삭제, 광고가 표시된 횟수와 시간, 광고를 누른 기록, IP 주소로 추정한 대략적인 지역.</li>
+<li><strong>보내지 않는 정보:</strong> 이름, 이메일, 저장 데이터, 광고 ID(IDFA 포함), 구매 내역, 정밀 위치.</li>
+</ul>
+<p>Firebase Analytics의 광고 ID 수집은 꺼 두었고, 동의 모드의 <code>ad_storage</code>, <code>ad_user_data</code>, <code>ad_personalization</code>은 항상 거부로 설정합니다. Analytics 계정은 AdMob 계정과 연결하지 않습니다. 이 제한이 3절의 광고 SDK 처리까지 멈추는 것은 아닙니다. 앱에는 Crashlytics 같은 별도의 충돌 보고 서비스가 없으며, 광고 SDK의 자체 진단 정보 처리는 3절을 따릅니다.</p>
 
 <h2>7. 보관과 삭제</h2>
 <p><strong>기기 내 기록:</strong> 앱 데이터 지우기 또는 앱 삭제로 기기에 저장된 기록을 삭제할 수 있습니다. 운영체제 백업이나 클라우드 저장에 남은 사본은 다시 설치할 때 복원될 수 있으므로 해당 설정에서 별도로 관리하세요.</p>
 <p><strong>클라우드 저장:</strong> 이용자의 Google 또는 Apple 계정에 보관되며 2절의 방법으로 삭제할 수 있습니다.</p>
+<p><strong>플레이 통계:</strong> 이용자와 이벤트 단위 기록은 14개월 뒤 지워지도록 설정했습니다. 같은 기록의 분석용 사본(Google BigQuery)도 14개월을 넘겨 보관하지 않습니다. 여러 사람의 기록을 합친 보고서는 더 오래 남을 수 있습니다. 통계를 끄거나 앱을 지워도 이미 보낸 기록이 바로 지워지지는 않습니다. 기록에 이름이나 이메일이 없어 특정 이용자의 기록을 찾지 못할 수 있으며, 삭제를 요청하면 할 수 있는 조치를 안내합니다.</p>
 <p><strong>Google 및 스토어:</strong> 광고·진단 정보와 스토어 구매 기록은 해당 제공자의 정책 및 법적 의무에 따라 보관됩니다. 앱 삭제, 광고 선택 변경 또는 광고 ID 삭제로 과거 기록까지 모두 지워지는 것은 아니며, 개발자가 Google·스토어의 기록을 직접 찾아 삭제할 수는 없습니다.</p>
 <p><strong>지원 문의:</strong> 받은 이메일과 첨부 자료는 문의 해결과 후속 대응에 필요한 기간 동안만 보관하며, 더 이상 필요하지 않으면 삭제합니다.</p>
 
@@ -87,7 +95,7 @@
 <p>이메일로 문의하면 이메일 주소, 이름 등 연락처와 이용자가 직접 보낸 기기 정보, 스테이지 번호, 스크린샷, 플레이 기록을 개발자가 받습니다. 이 정보는 문의 답변, 문제 재현·해결, 개인정보 요청 처리에만 사용합니다. 비밀번호나 결제 카드 정보 같은 불필요한 민감 정보는 보내지 마세요.</p>
 
 <h2>9. 서비스 제공자와 국외 처리</h2>
-<p>Google은 AdMob 광고·UMP 동의, Google Play 결제, Google Play 게임즈 저장된 게임을 처리하고, Apple은 App Store 결제와 iCloud 키-값 저장소를 처리합니다. 이 과정에서 관련 정보는 미국 등 이용자의 거주 국가 밖 서버로 전송·처리될 수 있습니다. 제공자별 처리·보관 방식과 권리 행사 방법은 각 정책을 확인하세요.</p>
+<p>Google은 AdMob 광고·UMP 동의, Firebase Analytics 플레이 통계, Google Play 결제, Google Play 게임즈 저장된 게임을 처리하고, Apple은 App Store 결제와 iCloud 키-값 저장소를 처리합니다. 이 과정에서 관련 정보는 미국 등 이용자의 거주 국가 밖 서버로 전송·처리될 수 있습니다. 플레이 통계는 앱을 쓰는 동안 기기에 모였다가 암호화된 연결로 미국의 Google LLC에 전송됩니다. 제공자별 처리·보관 방식과 권리 행사 방법은 각 정책을 확인하세요.</p>
 <ul>
 <li><a href="https://policies.google.com/privacy">Google 개인정보처리방침</a> · <a href="https://policies.google.com/technologies/partner-sites">Google이 파트너 앱의 정보를 사용하는 방법</a></li>
 <li><a href="https://www.apple.com/legal/privacy/">Apple 개인정보처리방침</a></li>
@@ -109,15 +117,15 @@
 
 <section id="en" lang="en">
 <h1>Privacy Policy</h1>
-<p class="meta">Effective date: December 23, 2026</p>
-<p>Mungmung Games ("we") makes the mobile game <strong>Cork &amp; Ribbon</strong> (the "App"). This policy explains game data stored on your device, cloud save, Google advertising, the remove-ads purchase, and your choices. The App needs no registration or separate App account, and we run no game server of our own.</p>
+<p class="meta">Effective date: December 24, 2026</p>
+<p>Mungmung Games ("we") makes the mobile game <strong>Cork &amp; Ribbon</strong> (the "App"). This policy explains game data stored on your device, cloud save, Google advertising, the remove-ads purchase, play statistics, and your choices. The App needs no registration or separate App account, and we run no game server of our own.</p>
 
 <h2>1. Data stored on your device</h2>
 <p>The App stores the following in its local storage on your device.</p>
 <ul>
-<li><strong>Progress (save data):</strong> per-stage clears, best stars, fewest moves and clear counts; coins; hint, undo and extra-bottle item counts; decor; the guest and recipe codex; guide screens already shown; whether Remove Ads was purchased; and settings (volume, mute, reduce motion, colour assist, haptics, language).</li>
+<li><strong>Progress (save data):</strong> per-stage clears, best stars, fewest moves and clear counts; coins; hint, undo and extra-bottle item counts; chapters whose star reward was received; the daily stage (last date, whether it was cleared, stamps); decor; the guest and recipe codex; guide screens already shown; whether Remove Ads was purchased; and settings (volume, mute, reduce motion, colour assist, haptics, language, play statistics choice).</li>
 <li><strong>Installation identifier:</strong> a random value the App creates on its first save, with a save counter and save time, so that copies of the save can be told apart. It is not linked to a name, email, device identifier or advertising ID.</li>
-<li><strong>Play log:</strong> up to the latest 2,000 stage attempts (result, moves, stars, play time, hints, undos, restarts and similar), stored on your device only. The App does not send this log and does not put it in cloud save. You can copy or clear it in Settings. If you paste a copied log into a support email, we receive it (section 8).</li>
+<li><strong>Play log:</strong> up to the latest 2,000 stage attempts (result, moves, stars, play time, hints, undos, restarts and similar), stored on your device only. The App does not send this log file and does not put it in cloud save. The play statistics the App sends are separate from this file and are described in section 6. You can copy or clear it in Settings. If you paste a copied log into a support email, we receive it (section 8).</li>
 </ul>
 <p>On Android, depending on your device backup settings, the progress file (<code>profile.json</code>) may be included in Google backups or device-to-device transfers. Other operating systems such as iOS may also back up App data according to your device settings. These backups are handled by the platform, not by us.</p>
 
@@ -158,17 +166,25 @@
 <ul>
 <li><strong>Ad consent:</strong> at launch the App checks your consent status with Google UMP and, where consent is required, shows a consent form before requesting ads. If the consent status cannot be determined, the App does not request ads.</li>
 <li><strong>Privacy options:</strong> when UMP reports that it is required, a [Privacy options] button appears in Settings, where you can review or change your ad choices at any time. Declining consent may limit ads or stop them from showing; it does not guarantee that non-personalized ads will always be shown. If you cannot find the button, <a href="#contact-en">contact us</a> with your App version and region.</li>
+<li><strong>Play statistics:</strong> if your device language is Korean, the App asks for your consent before sending anything. In other languages it sends statistics without asking. Either way, you can turn [Send Play Statistics] off or on in Settings at any time, and nothing more is collected once it is off. Statistics collected before that may still be sent. The game plays the same if you decline or turn it off. Where Google UMP reports that the GDPR applies, the App sends no play statistics and this setting does not appear. If the language or region of a device with statistics turned on changes, statistics may be sent after the next launch until the check completes.</li>
 <li><strong>Device settings:</strong> on Android you can reset or delete the Advertising ID in your device's ad settings. Menus and features depend on the operating system version.</li>
 <li><strong>Rewarded ads:</strong> watching a rewarded ad is your choice. SDK initialization and ad preloading can still happen before you choose to watch.</li>
 <li><strong>Cloud save:</strong> stop syncing or delete the cloud copy as described in section 2.</li>
 </ul>
 
-<h2>6. Analytics and crash reporting</h2>
-<p>The App contains no separate analytics or crash-reporting service added by us (for example Firebase Analytics or Crashlytics). We do not receive gameplay statistics. Diagnostic processing by the advertising SDK itself is covered in section 3.</p>
+<h2 id="play-statistics-en">6. Play statistics and crash reporting</h2>
+<p>We use Google Analytics for Firebase ("Firebase Analytics") to receive play statistics so that we can tune the game, for example its difficulty and how often ads appear. We do not use them to personalize ads or to find out who you are. Section 5 explains when they are sent and how to turn them off.</p>
+<ul>
+<li><strong>Play statistics:</strong> stage starts, continues, clears, failures (with the reason), exits and restarts, with the stage number (for the daily stage, a label instead of a number), whether it had been cleared before, attempt count, moves, play time, stars, use of hints, undos and extra bottles, and whether you got stuck; whether the ad button appeared; whether an ad was shown; and whether a rewarded ad was watched to the end.</li>
+<li><strong>Information the SDK adds:</strong> analytics identifiers created when the App is installed (such as the app instance ID), device model, operating system, language, time zone, app version and install source, when the App was first opened or reopened and how long it was used, screen changes, app updates, data clearing and removal, how often and how long ads were shown, ad taps, and an approximate region derived from the IP address.</li>
+<li><strong>Not sent:</strong> name, email, save data, advertising ID (including the IDFA), purchases and precise location.</li>
+</ul>
+<p>Advertising ID collection is turned off in Firebase Analytics, and consent mode always sets <code>ad_storage</code>, <code>ad_user_data</code> and <code>ad_personalization</code> to denied. Our Analytics account is not linked to our AdMob account. These limits do not stop processing by the advertising SDK described in section 3. The App has no separate crash-reporting service such as Crashlytics; diagnostic processing by the advertising SDK itself is covered in section 3.</p>
 
 <h2>7. Retention and deletion</h2>
 <p><strong>On-device data:</strong> clearing the App's data or uninstalling the App deletes the data stored on your device. Copies in operating-system backups or cloud save can be restored on reinstallation, so manage them separately in the relevant settings.</p>
 <p><strong>Cloud save:</strong> kept in your Google or Apple account and deleted as described in section 2.</p>
+<p><strong>Play statistics:</strong> user-level and event-level records are set to be deleted after 14 months, and copies we keep for analysis (Google BigQuery) are not kept longer than that. Reports that combine many players may remain longer. Turning statistics off or uninstalling the App does not immediately delete records already sent. The records contain no name or email, so we may be unable to find those of a particular person; if you ask for deletion, we will explain what we can do.</p>
 <p><strong>Google and stores:</strong> advertising and diagnostic information and store purchase records are retained under the relevant provider's policies and legal obligations. Uninstalling, changing ad choices or deleting an advertising ID does not erase all historical records, and we cannot directly locate and delete records held by Google or a store.</p>
 <p><strong>Support inquiries:</strong> emails and attachments we receive are kept only as long as needed to resolve the inquiry and follow up, then deleted.</p>
 
@@ -176,7 +192,7 @@
 <p>If you email us, we receive your contact details such as your email address and name, and anything you choose to send, such as device information, stage numbers, screenshots or a play log. We use this only to reply, reproduce and fix problems, and handle privacy requests. Please do not send unnecessary sensitive information such as passwords or card details.</p>
 
 <h2>9. Service providers and international processing</h2>
-<p>Google processes AdMob advertising and UMP consent, Google Play Billing, and Google Play Games saved games. Apple processes App Store payments and iCloud key-value storage. Relevant information may be transferred to and processed on servers outside your country, including in the United States. See each provider's policy for its processing, retention and how to exercise your rights.</p>
+<p>Google processes AdMob advertising and UMP consent, Firebase Analytics play statistics, Google Play Billing, and Google Play Games saved games. Apple processes App Store payments and iCloud key-value storage. Relevant information may be transferred to and processed on servers outside your country, including in the United States. Play statistics are gathered on the device while you use the App and sent to Google LLC in the United States over an encrypted connection. See each provider's policy for its processing, retention and how to exercise your rights.</p>
 <ul>
 <li><a href="https://policies.google.com/privacy">Google Privacy Policy</a> · <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from partner apps</a></li>
 <li><a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a></li>
