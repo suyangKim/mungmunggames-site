@@ -21,15 +21,15 @@
 
 <section id="ko">
 <h1>개인정보처리방침</h1>
-<p class="meta">시행일: 2026년 12월 16일</p>
+<p class="meta">시행일: [공개일 입력]</p>
 <p>Mungmung Games(이하 "개발자")는 모바일 게임 <strong>Pulse Sky: 요격 디펜스</strong>(구 TapShield, 이하 "앱")를 만들고 운영합니다. 이 방침은 기기 내 게임 기록, 지원 문의, Google 광고 및 선택적 Firebase 통계의 정보 처리를 구분하여 설명합니다. 앱 이용에 회원가입이나 로그인이 필요하지 않으며 개발자의 자체 게임 서버는 없습니다. 기능과 개인정보 선택 화면의 제공 여부는 앱 출시 버전, 플랫폼, 지역에 따라 다를 수 있습니다.</p>
 
 <h2>1. 기기 내 진행 기록과 지원 문의</h2>
-<p>캠페인 진행도, 별, 해금한 코어와 모듈, 최고 점수, 오디오·진동 설정 등은 앱의 <code>localStorage</code>에 저장됩니다. 앱은 게임 저장 파일을 개발자의 게임 서버로 전송하지 않습니다. Firebase 지원 버전에서 통계를 켜면 진행도 관련 일부 지표가 Google에 전송될 수 있으며, 아래 3절에서 별도로 설명합니다. 다만 Android 등 운영체제의 백업 설정에 따라 앱 데이터가 백업·복원될 수 있으므로, 모든 데이터가 기기에만 남는다고 보장하지는 않습니다.</p>
+<p>캠페인 진행도, 별, 해금한 코어와 모듈, 최고 점수, 오디오·진동 설정 등은 기기 안의 앱 저장 공간(<code>localStorage</code>와 iOS UserDefaults 또는 Android SharedPreferences)에 저장됩니다. 앱은 게임 저장 파일을 개발자의 게임 서버로 전송하지 않습니다. 통계를 켜면 진행도 관련 일부 지표가 Google에 전송될 수 있으며, 아래 3절에서 별도로 설명합니다. 다만 Android 등 운영체제의 백업 설정에 따라 앱 데이터가 백업·복원될 수 있으므로, 모든 데이터가 기기에만 남는다고 보장하지는 않습니다.</p>
 <p>이메일로 문의하면 이메일 주소, 이름 등 연락처와 이용자가 자발적으로 제공한 기기 정보, 작전 번호, 스크린샷, 오류·플레이 로그를 개발자가 받습니다. 이 정보는 문의 답변, 문제 재현·해결, 개인정보 요청 처리에 사용합니다. 문의에 비밀번호, 결제 카드 정보 등 불필요한 민감 정보를 보내지 마세요.</p>
 
 <h2>2. 광고와 Google의 정보 처리</h2>
-<p>앱에는 Google AdMob 광고 SDK가 포함되어 있습니다. 현재 확인한 빌드에는 테스트 광고 ID가 설정되어 있으며, 실제 광고 제공은 출시 버전과 설정에 따라 달라집니다. SDK는 <strong>광고가 화면에 표시될 때뿐 아니라 SDK 초기화, 광고 요청·미리 불러오기 단계에도</strong> 정보를 처리할 수 있습니다. 아래 항목은 SDK가 처리할 수 있는 정보 유형이며, 모든 항목이 매 실행에서 전송된다는 뜻은 아닙니다.</p>
+<p>앱에는 Google AdMob 광고 SDK가 포함되어 있습니다. 앱은 Google AdMob에 실제 광고를 요청합니다. 광고가 나오는지는 동의 선택, 지역, 광고 제거 구매 여부와 광고 공급 상황에 따라 달라집니다. SDK는 <strong>광고가 화면에 표시될 때뿐 아니라 SDK 초기화, 광고 요청·미리 불러오기 단계에도</strong> 정보를 처리할 수 있습니다. 아래 항목은 SDK가 처리할 수 있는 정보 유형이며, 모든 항목이 매 실행에서 전송된다는 뜻은 아닙니다.</p>
 <ul>
 <li>광고 식별자 등 기기 식별자(Android 광고 ID, 추적을 허용한 경우의 iOS IDFA 등)</li>
 <li>IP 주소와 이를 바탕으로 한 대략적인 위치</li>
@@ -43,16 +43,16 @@
 <p><strong>Google 처리와 국외 이전:</strong> Google LLC 및 관련 서비스 제공자가 이 정보를 미국 등 이용자의 거주 국가 밖 서버에서 처리할 수 있습니다. Google의 처리 방식, 보관 및 권리 행사 방법은 다음 공식 안내를 확인하세요.<br>
 <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a> · <a href="https://policies.google.com/technologies/partner-sites">Google이 파트너 앱의 정보를 사용하는 방법</a></p>
 
-<h2 id="analytics">3. Firebase Analytics: 기존 빌드와 선택적 통계 지원 버전</h2>
-<p><strong>기존 업로드 빌드 5에는 Firebase 분석 기능이 없으며 Firebase 게임플레이 이벤트를 전송하지 않습니다.</strong> 테스트 빌드 6에는 Firebase Analytics SDK와 게임 이벤트·설정 연결을 포함했고 Android·iOS 서명 패키지 생성 및 테스트용 스토어 업로드를 완료했습니다. Android는 내부 테스트 초안으로 저장했고 iOS는 Apple 내부 테스트 처리 상태를 확인했습니다. 이는 실제 단말에서 이벤트 수신·동의 동작을 검증하거나 정식 출시를 완료했다는 의미가 아닙니다. 소스 구현이나 이 방침의 게시만으로 기존 설치본에 분석 기능이 추가되지는 않습니다.</p>
-<p><strong>선택과 목적:</strong> Firebase 지원 버전(테스트 빌드 6 포함)의 설계 기준은 통계 수집 <strong>기본 OFF</strong>입니다. 이용자가 안내를 읽고 설정의 <strong>“플레이 통계 보내기”</strong>를 명시적으로 켠 뒤에만 수집을 시작하며, 끈 선택은 앱 재시작 후에도 유지합니다. 이 기능은 게임 밸런스, 안정성 및 진행 흐름 개선을 위한 것이며 기존 빌드에 이 스위치가 있다고 보장하지 않습니다.</p>
+<h2 id="analytics">3. Firebase Analytics: 선택적 통계</h2>
+<p>앱에는 Firebase Analytics SDK가 들어 있습니다. <strong>통계 수집은 기본으로 꺼져 있으며, 이용자가 허용하기 전에는 게임플레이 이벤트를 Firebase로 보내지 않습니다.</strong></p>
+<p><strong>선택과 목적:</strong> 이용자가 통계 안내 창에서 <strong>“허용”</strong>을 누르거나 설정의 <strong>“플레이 통계 보내기”</strong>를 켠 뒤에만 수집을 시작하며, 끈 선택은 앱 재시작 후에도 유지합니다. 이 기능은 게임 밸런스, 안정성 및 진행 흐름 개선을 위한 것입니다.</p>
 <p><strong>통계를 켠 경우의 게임 정보:</strong> 스테이지 시작·종료·중단(전장·스테이지, 코어·모듈, 시도 횟수, 성공 여부, 별, 남은 도시 상태, 플레이 시간, 부활·발사 횟수), 무한 방어·보스 건틀릿의 진행·기록·달성, 코어·모듈 해금·선택, 광고 결과, 구매·복원 결과(이전 버전의 시뮬레이션 포함)와 화면 전환을 수집할 수 있습니다. 진행 속성에는 최대 전장, 완료 스테이지 수, 보유 별·코어 수, 광고 제거 상태, 무한 방어 최고 웨이브가 포함될 수 있습니다. 구매 결과 통계는 카드 정보를 포함하지 않으며, 이전 버전의 시뮬레이션 결과만으로 실제 결제가 이루어졌다고 볼 수는 없습니다.</p>
 <p><strong>통계를 켠 경우 SDK가 자동 처리할 수 있는 정보:</strong> 가명 앱 인스턴스 식별자, iOS 벤더 식별자(IDFV) 등 기기 관련 식별자, 세션·앱 실행 및 수명주기 이벤트, 앱 버전·기본 기기 정보, IP를 이용한 국가 수준의 대략적인 위치가 포함될 수 있습니다. 앱 인스턴스 식별자가 사용되므로 이를 익명 정보라고 보장하지 않습니다. Firebase 분석용 광고 ID 수집은 Android에서 비활성화하고 iOS에서는 광고 ID 미지원 구성을 사용합니다. 개발자가 Firebase User ID를 설정하거나 연락처·자유 입력 텍스트를 분석 이벤트로 보내지는 않습니다. 이 제한은 별도 AdMob SDK의 처리에 적용되지 않습니다.</p>
 <p><strong>Google 처리·보관:</strong> Google은 Firebase/GA4 서비스를 통해 통계를 처리하며 미국 등 국외 서버에서 처리할 수 있습니다. GA4의 세부 위치·기기 데이터 수집과 광고 개인 최적화는 비활성화되어 있고 Google Signals는 활성화되어 있지 않습니다. 이러한 설정이 기본 기기 정보나 국가 수준 위치 처리를 모두 없애는 것은 아닙니다. Firebase/GA4의 이벤트 및 사용자 데이터 보관 설정은 <strong>14개월</strong>이며 사용자 데이터 보관 기간은 새 활동 발생 시 재설정될 수 있습니다. 이 기간은 AdMob, 지원 이메일 또는 기기 내 기록의 공통 보관 기간이 아닙니다. Google의 처리·권리 안내는 <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>과 <a href="https://policies.google.com/technologies/partner-sites">파트너 앱 정보 이용 안내</a>를 확인하세요.</p>
 <p><strong>철회·삭제:</strong> 지원 버전에서 “플레이 통계 보내기”를 끄면 이후 Firebase 분석 수집을 중단합니다. 이미 수집한 Google 기록의 즉시 삭제나 AdMob 광고 처리 중단을 의미하지 않습니다. 삭제 등 권리 요청은 <a href="#contact">개발자에게 문의</a>할 수 있으며, 계정이나 직접 설정한 User ID가 없어 특정 통계 기록의 식별·삭제에는 제약이 있을 수 있습니다. 실제 네이티브 동작과 배포 여부는 해당 출시 버전 안내를 확인하세요.</p>
 
 <h2>4. 인앱 구매</h2>
-<p>이전 테스트 빌드 6까지의 네이티브 구매 경로는 시뮬레이션이었습니다. 테스트 빌드 7에는 광고 제거 비소모성 상품의 Google Play·Apple App Store 구매·복원·소유권 확인 SDK 연결을 포함했습니다. 이는 실제 기기에서 구매·복원·환불을 검증했거나 정식 출시를 완료했다는 의미는 아닙니다. 테스트 광고 사용은 결제까지 무료라는 의미가 아니며, 구매 테스트에는 해당 스토어의 샌드박스 또는 라이선스 테스터 조건이 필요합니다.</p>
+<p>앱에는 광고 제거 상품(한 번 구매하는 비소모성 상품)이 있습니다. 구매, 구매 복원과 소유권 확인은 Google Play 또는 Apple App Store를 통해 이루어집니다.</p>
 <p>구매 지원 버전에서는 해당 스토어가 결제를 처리하며 개발자는 카드 번호 같은 결제 정보를 받지 않습니다. 앱은 상품·거래 식별정보, 구매·복원·환불 상태와 광고 제거 권한 판정 결과를 처리할 수 있습니다. 스토어가 보유한 거래 정보, 기기에서 판정하는 권한, Google 분석으로 전송될 수 있는 결과는 구분하며 모두 기기에만 남는다고 보장하지 않습니다. 상품 제공·가격·복원은 스토어 및 계정·출시 버전 조건에 따릅니다. 선택적 통계가 켜진 지원 버전에서는 구매·복원 결과와 SDK 구성/실제 스토어 거래 조건에 따른 자동 인앱 구매 이벤트가 Google에서 처리될 수 있습니다. 실제 전송 필드와 구매 동작은 아직 기기에서 검증하지 않았습니다.<br>
 <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a> · <a href="https://www.apple.com/legal/privacy/">Apple 개인정보처리방침</a></p>
 
@@ -98,15 +98,15 @@
 
 <section id="en" lang="en">
 <h1>Privacy Policy</h1>
-<p class="meta">Effective date: December 16, 2026</p>
+<p class="meta">Effective date: [publication date]</p>
 <p>Mungmung Games ("we") makes the mobile game <strong>Pulse Sky: Intercept Defense</strong> (formerly TapShield; the "App"). This policy distinguishes local game records, support inquiries, Google advertising and optional Firebase statistics. No account or login is required, and we do not operate a game server. Features and privacy controls may vary by released App version, platform and region.</p>
 
 <h2>1. Local progress and support inquiries</h2>
-<p>Campaign progress, stars, unlocked cores and modules, high scores, and audio and vibration settings are stored in the App's <code>localStorage</code>. The App does not send the game save file to a developer-operated game server. Enabling statistics in a Firebase-enabled release may send selected progression metrics to Google, as described separately in section 3. However, operating-system backup settings, including Android backup, may allow App data to be backed up and restored, so we do not guarantee that all data stays exclusively on the device.</p>
+<p>Campaign progress, stars, unlocked cores and modules, high scores, and audio and vibration settings are stored in the App's storage on your device (<code>localStorage</code> and iOS UserDefaults or Android SharedPreferences). The App does not send the game save file to a developer-operated game server. Enabling statistics may send selected progression metrics to Google, as described separately in section 3. However, operating-system backup settings, including Android backup, may allow App data to be backed up and restored, so we do not guarantee that all data stays exclusively on the device.</p>
 <p>If you contact us by email, we receive your email address, any name or other contact details, and device information, stage numbers, screenshots, error or gameplay logs that you voluntarily provide. We use this information to answer inquiries, reproduce and resolve problems, and handle privacy requests. Do not send passwords, payment card details or other unnecessary sensitive information.</p>
 
 <h2>2. Advertising and Google's processing</h2>
-<p>The App includes the Google AdMob advertising SDK. The builds currently reviewed use test ad IDs; actual ad availability depends on the released version and configuration. The SDK may process information <strong>during SDK initialization, ad requests and preloading, not only when an ad is displayed</strong>. The following are categories the SDK can process, not a statement that every category is sent on every launch:</p>
+<p>The App includes the Google AdMob advertising SDK. The App requests real ads from Google AdMob. Whether an ad appears depends on your consent choices, region, any Remove Ads purchase and ad availability. The SDK may process information <strong>during SDK initialization, ad requests and preloading, not only when an ad is displayed</strong>. The following are categories the SDK can process, not a statement that every category is sent on every launch:</p>
 <ul>
 <li>Device identifiers, including advertising identifiers (Android Advertising ID and iOS IDFA when tracking is permitted)</li>
 <li>IP address and approximate location derived from it</li>
@@ -120,16 +120,16 @@
 <p><strong>Google processing and international transfers:</strong> Google LLC and related service providers may process this information on servers outside your country, including the United States. See these official notices for Google's processing, retention and rights procedures:<br>
 <a href="https://policies.google.com/privacy">Google Privacy Policy</a> · <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from partner apps</a></p>
 
-<h2 id="analytics-en">3. Firebase Analytics: older builds and optional-statistics releases</h2>
-<p><strong>Previously uploaded build 5 does not include Firebase analytics and does not send Firebase gameplay events.</strong> Test build 6 packages the Firebase Analytics SDK, game events and settings connections; signed Android/iOS packages and test-store uploads are complete. Android is saved as an internal-testing draft, and Apple processing reached internal testing for iOS. This does not mean that event receipt or consent behavior has been validated on physical devices, or that a public release is complete. Source implementation or publication of this policy does not add analytics to existing installations.</p>
-<p><strong>Choice and purpose:</strong> the design requirement for Firebase-enabled versions, including test build 6, is collection <strong>OFF by default</strong>. Collection starts only after you read the notice and explicitly enable <strong>“플레이 통계 보내기” (Send gameplay statistics)</strong> in settings, and an OFF choice persists across App restarts. Statistics support game balance, stability and progression improvements. We do not claim that older builds already have this switch.</p>
+<h2 id="analytics-en">3. Firebase Analytics: optional statistics</h2>
+<p>The App includes the Firebase Analytics SDK. <strong>Statistics are off by default, and the App does not send gameplay events to Firebase before you allow it.</strong></p>
+<p><strong>Choice and purpose:</strong> collection starts only after you tap <strong>“Allow”</strong> in the statistics notice or turn on <strong>“Send gameplay statistics”</strong> in settings, and an OFF choice persists across App restarts. Statistics support game balance, stability and progression improvements.</p>
 <p><strong>Game information when enabled:</strong> statistics may include stage starts, endings and quits (theater, stage, core and modules, attempts, success, stars, remaining city status, duration, revives and shots), Endless and Boss Gauntlet runs, records and milestones, core/module unlocks and selections, ad outcomes, purchase/restore outcomes (including simulations in older versions) and screen transitions. Progression properties may include highest theater, stages cleared, stars and cores owned, Remove Ads status and highest Endless wave. Purchase-result telemetry does not include card information, and simulation results from older versions do not establish that real payments occurred.</p>
 <p><strong>Information the SDK may process automatically when statistics are enabled:</strong> pseudonymous App-instance identifiers, device-related identifiers such as the iOS vendor identifier (IDFV), session, App-launch and lifecycle events, App version and basic device information, and country-level approximate location derived from IP may be processed. App-instance identifiers mean that we do not promise anonymity. Advertising ID collection for Firebase analytics is disabled on Android, and the iOS configuration excludes advertising ID support. We do not set a Firebase User ID or send contacts or free-text input as analytics events. These limits do not apply to the separate AdMob SDK.</p>
 <p><strong>Google processing and retention:</strong> Google processes statistics through Firebase/GA4, potentially on servers outside your country, including the United States. GA4 granular location/device collection and ad personalization are disabled, and Google Signals is not enabled. These settings do not eliminate all basic device information or country-level location processing. Firebase/GA4 event and user data retention is set to <strong>14 months</strong>; user-data retention may reset when new activity occurs. This is not a common retention period for AdMob, support emails or local records. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites">partner-app information notice</a> for Google's processing and rights procedures.</p>
 <p><strong>Withdrawal and deletion:</strong> in a supported release, turning off Send gameplay statistics stops future Firebase analytics collection. It does not immediately delete records Google already collected or stop AdMob advertising processing. You can <a href="#contact-en">contact us</a> about deletion or other rights; identifying and deleting particular analytics records may be limited because there is no account or developer-assigned User ID. Check the relevant release information for actual native functionality and availability.</p>
 
 <h2>4. In-app purchases</h2>
-<p>Native purchase paths through test build 6 used simulations. Test build 7 includes SDK connections for buying, restoring and checking ownership of the non-consumable Remove Ads product through Google Play and Apple App Store. This does not establish verified device-level purchase, restoration or refund behavior, or a public release. Test ads do not make purchases free; purchase testing requires the relevant store sandbox or license-tester conditions.</p>
+<p>The App offers Remove Ads, a one-time (non-consumable) product. Buying, restoring and checking ownership go through Google Play or the Apple App Store.</p>
 <p>In purchase-enabled versions, the store processes payments; we do not receive payment details such as card numbers. The App may process product/transaction identifiers, purchase, restoration or refund state, and Remove Ads entitlement decisions. Store-held transaction information, entitlement evaluated on the device, and outcomes that may be sent to Google analytics are distinct; we do not promise that all such information remains on the device. Availability, price and restoration depend on the store, account and released version. Where optional statistics are enabled, purchase/restore outcomes and automatic in-app purchase events may be processed by Google depending on the SDK configuration and actual store-transaction conditions. Actual transmitted fields and purchase behavior have not yet been verified on devices.<br>
 <a href="https://policies.google.com/privacy">Google Privacy Policy</a> · <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a></p>
 
